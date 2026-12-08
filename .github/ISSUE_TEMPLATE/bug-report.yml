@@ -1,0 +1,71 @@
+name: Баг / ошибка в OX Code
+description: Сообщить о сбое, зависании, неверном анализе BSL, ошибке редактора или теста.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Опишите проблему так, чтобы её можно было воспроизвести. Пожалуйста, не прикладывайте пароли, токены и персональные данные из баз 1С.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Область
+      options:
+        - Установка и запуск (.vsix / активация)
+        - Дерево метаданных и свойства (XSD)
+        - Редактор управляемых форм / макетов / СКД
+        - Редактор BSL / анализатор / CodeLens
+        - Автотесты (YAxUnit / Vanessa)
+        - Отладка (F5) / Консоль запросов / ИБ
+        - OX Git Webview / diff
+        - AI / MCP-сервер
+        - Другое
+    validations:
+      required: true
+  - type: input
+    id: ox_version
+    attributes:
+      label: Версия OX Code
+      placeholder: "например, 0.25.0"
+    validations:
+      required: true
+  - type: input
+    id: onec_version
+    attributes:
+      label: Версия платформы 1С
+      placeholder: "например, 8.3.27.2342"
+  - type: input
+    id: vscode_version
+    attributes:
+      label: Версия VS Code
+      placeholder: "например, 1.149.0 (Help -> About)"
+  - type: input
+    id: diagnostic_code
+    attributes:
+      label: Код ошибки из «Журнала OX Code» (если есть)
+      placeholder: "например, OX-CODE-TEST-0904 или OX-CODE-BSL-..."
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги воспроизведения
+      placeholder: |
+        1. Открыл выгрузку CF/CFE...
+        2. Нажал кнопку / вызвал команду...
+        3. Увидел ошибку...
+    validations:
+      required: true
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: Ожидаемое и фактическое поведение
+      placeholder: |
+        Ожидалось: ...
+        По факту: ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs_screenshots
+    attributes:
+      label: Логи или скриншоты
+      description: Можно перетащить PNG-скриншот прямо сюда или вставить фрагмент из «Журнала OX Code» / `platform.log`.

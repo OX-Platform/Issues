@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Памятка по установке и быстрому старту
+    url: https://github.com/OX-Platform/Issues#readme
+    about: Перед заведением Issue проверьте требования (VS Code >= 1.141.0, Windows x64, 1С 8.3.x) и коды в «Журнале OX Code».

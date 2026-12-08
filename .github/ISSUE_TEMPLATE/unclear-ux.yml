@@ -1,0 +1,46 @@
+name: Непонятный интерфейс или состояние
+description: Сообщить о месте в UI, где непонятно что нажимать, почему что-то не срабатывает или как настроить сценарий.
+title: "[UX]: "
+labels: ["ux-unclear"]
+body:
+  - type: input
+    id: ox_version
+    attributes:
+      label: Версия OX Code
+      placeholder: "например, 0.25.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Экран / панель
+      options:
+        - Дерево проектов и метаданных
+        - Автотесты (AutoTests / Окружение / Профили)
+        - Линзы разработчика / CodeLens в BSL
+        - Дизайнер управляемых форм
+        - Отладка / ИБ / Консоль запросов
+        - OX Git
+        - Установка и первоначальная настройка
+        - Другое
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Что вы пытались сделать?
+      placeholder: Опишите задачу простыми словами.
+    validations:
+      required: true
+  - type: textarea
+    id: confusion
+    attributes:
+      label: Что сбило с толку или оказалось неочевидным?
+      placeholder: Что было написано на экране / какая кнопка не сработала / какого пояснения не хватило?
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Скриншот (очень помогает)
+      description: Прикрепите скриншот окна VS Code в этом состоянии (без секретов/паролей).

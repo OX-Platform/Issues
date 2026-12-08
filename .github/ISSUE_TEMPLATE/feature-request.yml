@@ -1,0 +1,19 @@
+name: Предложение по улучшению
+description: Предложить новую фичу, конструктор BSL/метаданных, правило или удобство в работе.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Какую задачу в 1С это решает?
+      placeholder: Опишите сценарий из повседневной разработки (как сейчас делаете в Конфигураторе / EDT / вручную).
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Как это должно работать в OX Code?
+      placeholder: Кнопка, команда, диагностика или автодействие.
+    validations:
+      required: true
